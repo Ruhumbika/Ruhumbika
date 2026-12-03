@@ -395,6 +395,8 @@
   <rect x="942.1" y="110" width="12.9" height="11" rx="2" fill="#1b544b"/>
   <text x="942.1" y="86" class="label" fill="#b6ceda">Dec</text>
   <rect x="942.1" y="124" width="12.9" height="11" rx="2" fill="#1c303e"/>
+  <rect x="942.1" y="138" width="12.9" height="11" rx="2" fill="#1c303e"/>
+  <rect x="942.1" y="152" width="12.9" height="11" rx="2" fill="#1c303e"/>
   <rect class="wake" style="animation-delay:10.16s" x="823.5" y="124" width="12.9" height="11" rx="2" fill="none" stroke="#f9c983"/>
   <rect class="wake" style="animation-delay:10.16s" x="823.5" y="138" width="12.9" height="11" rx="2" fill="none" stroke="#f9c983"/>
   <rect class="wake" style="animation-delay:10.86s" x="874.3" y="124" width="12.9" height="11" rx="2" fill="none" stroke="#f9c983"/>
