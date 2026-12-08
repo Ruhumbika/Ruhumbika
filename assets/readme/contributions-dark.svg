@@ -393,6 +393,7 @@
   <rect x="925.1" y="180" width="12.9" height="11" rx="2" fill="#1b544b"/>
   <rect x="942.1" y="96" width="12.9" height="11" rx="2" fill="#1c303e"/>
   <rect x="942.1" y="110" width="12.9" height="11" rx="2" fill="#1b544b"/>
+  <rect x="942.1" y="124" width="12.9" height="11" rx="2" fill="#1c303e"/>
   <rect class="wake" style="animation-delay:9.93s" x="806.5" y="124" width="12.9" height="11" rx="2" fill="none" stroke="#f9c983"/>
   <rect class="wake" style="animation-delay:9.93s" x="806.5" y="138" width="12.9" height="11" rx="2" fill="none" stroke="#f9c983"/>
   <rect class="wake" style="animation-delay:10.63s" x="857.3" y="124" width="12.9" height="11" rx="2" fill="none" stroke="#f9c983"/>
